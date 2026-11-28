@@ -8,10 +8,18 @@ distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 2026111201 (2026111201), 2026-11-12. Carpe Diem build 1090, the full edition.
+Build 2026112802 (2026112802), 2026-11-28. Carpe Diem build 1093, the full edition.
 The project was made by The Forge on 19 October 2026 (then Carpe Diem build 1058).
 
 NEW IN THIS BUILD
+  Four new sticky note papers, the wisteria shades the family's notes now share: Hydrangea, Orchid, Lilac grey and
+  Wisteria, each with its own deep night. Primrose keeps its pastel yellow by day and turns a champagne taupe by night
+  in place of the olive bronze. The six papers you know are otherwise as they were.
+
+  This build also carries what Carpe Diem 1091 and 1092 brought (the Library's Thread showing its needle points again;
+  the Schedae panel in the design of Ingenium's), which this repository had not yet had.
+
+EARLIER, IN CARPE DIEM 1090
   No change in this edition's pages: build 1090 brings the demonstrations up to date with builds 1082 to 1089, and in
   their Guidebook places the Projects chapter in Your projects (it had fallen into a tenth section of its own).
 

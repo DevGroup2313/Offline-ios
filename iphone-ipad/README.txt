@@ -7,12 +7,18 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 2026122403 (2026122403), 2026-12-24. Carpe Diem build 1106, the full edition.
+Build 2026122404 (2026122404), 2026-12-24. Carpe Diem build 1107, the full edition.
 
 THIS PACKAGE IS FOR: iPhone and iPad (one app for both).
 
 
 NEW IN THIS BUILD
+  In the Les Misérables module the French edition's book key now has a name of its own, "Open Les Misérables, French
+  edition book card", as Madame Bovary's has; until now both of the module's book keys read the same. In French the two
+  books read "Les Misérables (édition anglaise)" and "Les Misérables (édition française)". In French the week tabs and
+  week headings of every module now read "Semaine 1", with the space they had lost.
+
+EARLIER, IN CARPE DIEM 1106
   Les Misérables by Victor Hugo joins the curriculum, as the sixth of Term Four's nine modules, between Zola's Germinal
   and Dickens's A Tale of Two Cities: read whole in English, with the French edition beside it for set passages. It has
   everything a Term Four module has, in English and in French: the lecture for each of its four weeks, the guiding
@@ -235,7 +241,7 @@ THE APP FILE, CarpeDiem.ipa
     and open the repository's "Releases" page, then the release
     "Carpe Diem for iPhone and iPad". Under "Assets", click
     CarpeDiem.ipa to download it. The release notes say "build" and a
-    number: if it is 2026122403, it is this version. Go to step 16.
+    number: if it is 2026122404, it is this version. Go to step 16.
 15. Otherwise, have GitHub build it once (Part 3), then come back here.
 
 ONCE, ON THE WINDOWS LAPTOP

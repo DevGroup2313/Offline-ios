@@ -69,9 +69,11 @@ env:
 jobs:
   ipa:
     # macos-15, not macos-latest (macOS 26): on 24 December 2026 GitHub gave this job no macOS 26 computer at the builds of
-    # 1110 and 1111, twice each ("The job was not acquired by Runner of type hosted even after multiple attempts"); its
-    # macOS 15 computers were given at once to other builds that day. The next step picks the newest finished Xcode 26 on
-    # the computer (Xcode 26.3 there on 24 December; the build of 1112 used Xcode 26.6 on macOS 26).
+    # 1110 and 1111, twice each ("The job was not acquired by Runner of type hosted even after multiple attempts").
+    # macOS 15 is no cure: that day one of its computers was given at once to Clavis's iPhone and iPad build, but
+    # Phaistos's iPhone and iPad builds, which ask for macos-15, also waited. A build cancelled for want of a computer is
+    # simply run again. The next step picks the newest finished Xcode 26 on the computer (Xcode 26.3 there on 24 December;
+    # the build of 1112 used Xcode 26.6 on macOS 26).
     runs-on: macos-15
     timeout-minutes: 75
     defaults:

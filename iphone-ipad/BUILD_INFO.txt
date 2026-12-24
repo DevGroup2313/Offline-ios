@@ -1,6 +1,7 @@
 Carpe Diem
-Build: 2026-10-19
-Pass: 20261019
-Stamp: 20261019
+Build: 2026-12-24
+Pass: 2026122401
+Stamp: 2026122401
+Carpe Diem: build 1104, the full edition
 Copyright (c) 2026 Yannie D. Forest. All rights reserved.
 NO LICENCE IS GRANTED.

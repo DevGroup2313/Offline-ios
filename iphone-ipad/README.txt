@@ -7,9 +7,21 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 20261019 (20261019), 2026-10-19. Made by The Forge, 19 October 2026.
+Build 2026122401 (2026122401), 2026-12-24. Carpe Diem build 1104, the full edition.
 
 THIS PACKAGE IS FOR: iPhone and iPad (one app for both).
+
+
+NEW IN THIS BUILD
+  This is now the full edition of Carpe Diem, build 1104, the same app as on the
+  Mac, on Windows and on the Fire tablet, in place of the committee
+  demonstration of build 1058 that this package held until now. If the
+  demonstration on your iPhone or iPad holds anything you want to keep,
+  export a backup from it before you put this build on the device.
+
+  The About panel reads again as it was written before build 1060, each part in full, in English and in French: what
+  Carpe Diem is, the seal, what runs on your device, how Carpe Diem teaches, and about the creator. Build 1060 had cut
+  these paragraphs to about half their length; they are back word for word, as build 1059 had them.
 
 
 TWO WAYS TO PUT THE APP ON YOUR IPHONE OR IPAD
@@ -208,7 +220,7 @@ THE APP FILE, CarpeDiem.ipa
     and open the repository's "Releases" page, then the release
     "Carpe Diem for iPhone and iPad". Under "Assets", click
     CarpeDiem.ipa to download it. The release notes say "build" and a
-    number: if it is 20261019, it is this version. Go to step 16.
+    number: if it is 2026122401, it is this version. Go to step 16.
 15. Otherwise, have GitHub build it once (Part 3), then come back here.
 
 ONCE, ON THE WINDOWS LAPTOP

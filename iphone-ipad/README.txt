@@ -7,12 +7,18 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 2026122405 (2026122405), 2026-12-24. Carpe Diem build 1108, the full edition.
+Build 2026122406 (2026122406), 2026-12-24. Carpe Diem build 1109, the full edition.
 
 THIS PACKAGE IS FOR: iPhone and iPad (one app for both).
 
 
 NEW IN THIS BUILD
+  The Library's Hidden Architecture card now stands above the side keys, as a book card does: on a phone the side keys
+  no longer cover the end of its lines. In French the line under a companion book joins "de" to the title as French
+  does: "Étudié aux côtés des Misérables", "du Rouge et le Noir" and "d’Histoires", in place of "de Les Misérables", "de
+  Le Rouge et le Noir" and "de Histoires".
+
+EARLIER, IN CARPE DIEM 1108
   The book cards now have a Night look of their own. By Night a card's page is a dark page by lamplight, in the
   Library's dark academia colours: warm ivory words on a deep umber page, the headings, the rule and the stars in gold
   leaf, the Mark as read key edged in gold and the Close the book key in leather, in place of the cream page that stayed
@@ -248,7 +254,7 @@ THE APP FILE, CarpeDiem.ipa
     and open the repository's "Releases" page, then the release
     "Carpe Diem for iPhone and iPad". Under "Assets", click
     CarpeDiem.ipa to download it. The release notes say "build" and a
-    number: if it is 2026122405, it is this version. Go to step 16.
+    number: if it is 2026122406, it is this version. Go to step 16.
 15. Otherwise, have GitHub build it once (Part 3), then come back here.
 
 ONCE, ON THE WINDOWS LAPTOP

@@ -7,12 +7,18 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 2026122401 (2026122401), 2026-12-24. Carpe Diem build 1104, the full edition.
+Build 2026122402 (2026122402), 2026-12-24. Carpe Diem build 1105, the full edition.
 
 THIS PACKAGE IS FOR: iPhone and iPad (one app for both).
 
 
 NEW IN THIS BUILD
+  The About panel's opening paragraph now says when Carpe Diem can show you a notice or ask you to sign in: there are no
+  notifications unless you turn on desktop alerts, and nothing to sign in to unless you choose to protect your copy with a
+  password of your own (the sign-in of build 1086). The sentence keeps the owner's words; the rest of the panel is as build
+  1104 restored it, in English and in French.
+
+EARLIER, IN CARPE DIEM 1104
   This is now the full edition of Carpe Diem, build 1104, the same app as on the
   Mac, on Windows and on the Fire tablet, in place of the committee
   demonstration of build 1058 that this package held until now. If the
@@ -220,7 +226,7 @@ THE APP FILE, CarpeDiem.ipa
     and open the repository's "Releases" page, then the release
     "Carpe Diem for iPhone and iPad". Under "Assets", click
     CarpeDiem.ipa to download it. The release notes say "build" and a
-    number: if it is 2026122401, it is this version. Go to step 16.
+    number: if it is 2026122402, it is this version. Go to step 16.
 15. Otherwise, have GitHub build it once (Part 3), then come back here.
 
 ONCE, ON THE WINDOWS LAPTOP

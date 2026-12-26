@@ -7,12 +7,21 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 2026122510 (2026122510), 2026-12-25. Carpe Diem build 1114, the full edition.
+Build 2026122610 (2026122610), 2026-12-26. Carpe Diem build 1116, the full edition.
 
 THIS PACKAGE IS FOR: iPhone and iPad (one app for both).
 
 
 NEW IN THIS BUILD
+  On the Quiet Screen, the waterfalls of the elven valley and of Velaris are now real water, filmed at real falls in Yosemite
+  and in the Grand Canyon, and each stands where such a fall would: the great falls at the head of their valleys, down a high
+  cliff, and the elven valley's two small falls over the edge of a cliff, out of a wood and down into trees. The dark stains the
+  drawn water had left on the rock are gone. Four quiet scenes join the cities: the Moonlit lake, the Moon in mist, Dusk and the
+  Lantern, each by Day and by Night, on one calm lake, in the list of places under Quiet scenes. Over Velaris by Night a river of
+  stars crosses the sky with a crescent moon, and in every place the water's mirror is truer. The side bar now folds away: a
+  small arrow key beside its head puts it away and gives its room to the page, and the same key, at the left edge, brings it back.
+
+EARLIER, IN CARPE DIEM 1114
   Carpe Diem opens on its new introduction door, which fills the whole screen: a brass hourglass on two navy books (press it and
   it turns over), in a cream study by Day and in deep navy by Night, set for an iPhone and for an iPad held either way. The
   pages themselves are as they were: the other changes of this build are for larger screens and for the programs on a Mac and
@@ -277,7 +286,7 @@ THE APP FILE, CarpeDiem.ipa
     and open the repository's "Releases" page, then the release
     "Carpe Diem for iPhone and iPad". Under "Assets", click
     CarpeDiem.ipa to download it. The release notes say "build" and a
-    number: if it is 2026122510, it is this version. Go to step 16.
+    number: if it is 2026122610, it is this version. Go to step 16.
 15. Otherwise, have GitHub build it once (Part 3), then come back here.
 
 ONCE, ON THE WINDOWS LAPTOP

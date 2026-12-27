@@ -7,12 +7,19 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 2026122610 (2026122610), 2026-12-26. Carpe Diem build 1116, the full edition.
+Build 2026122710 (2026122710), 2026-12-27. Carpe Diem build 1117, the full edition.
 
 THIS PACKAGE IS FOR: iPhone and iPad (one app for both).
 
 
 NEW IN THIS BUILD
+  The Author Studio has a new room, The page. Point at any part of Carpe Diem and it lifts; press it, and a bar beside it
+  rewrites it where it stands, copies, cuts, pastes, deletes or moves it, chooses the part around it, adds after it, or changes
+  its look: its size, its weight, its alignment and its colour, in colours of its own by Day and by Night. The Studio steps aside
+  to the right while you work, so the page stays in view. Every change is kept on your device, written in the Studio's log with
+  its Undo, held in your saved versions, and laid again each time Carpe Diem draws the page. The room reads in English and in French.
+
+EARLIER, IN CARPE DIEM 1116
   On the Quiet Screen, the waterfalls of the elven valley and of Velaris are now real water, filmed at real falls in Yosemite
   and in the Grand Canyon, and each stands where such a fall would: the great falls at the head of their valleys, down a high
   cliff, and the elven valley's two small falls over the edge of a cliff, out of a wood and down into trees. The dark stains the
@@ -286,7 +293,7 @@ THE APP FILE, CarpeDiem.ipa
     and open the repository's "Releases" page, then the release
     "Carpe Diem for iPhone and iPad". Under "Assets", click
     CarpeDiem.ipa to download it. The release notes say "build" and a
-    number: if it is 2026122610, it is this version. Go to step 16.
+    number: if it is 2026122710, it is this version. Go to step 16.
 15. Otherwise, have GitHub build it once (Part 3), then come back here.
 
 ONCE, ON THE WINDOWS LAPTOP

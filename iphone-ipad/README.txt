@@ -7,12 +7,16 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 2026122710 (2026122710), 2026-12-27. Carpe Diem build 1117, the full edition.
+Build 2026122810 (2026122810), 2026-12-28. Carpe Diem build 1118, the full edition.
 
 THIS PACKAGE IS FOR: iPhone and iPad (one app for both).
 
 
 NEW IN THIS BUILD
+  On a large display Carpe Diem's page now reaches across the window beside its side bar, as Ingenium's pages do, and the seal
+  behind Home spans the page, by Day and by Night. On a 16-inch screen and smaller nothing changes.
+
+EARLIER, IN CARPE DIEM 1117
   The Author Studio has a new room, The page. Point at any part of Carpe Diem and it lifts; press it, and a bar beside it
   rewrites it where it stands, copies, cuts, pastes, deletes or moves it, chooses the part around it, adds after it, or changes
   its look: its size, its weight, its alignment and its colour, in colours of its own by Day and by Night. The Studio steps aside
@@ -293,7 +297,7 @@ THE APP FILE, CarpeDiem.ipa
     and open the repository's "Releases" page, then the release
     "Carpe Diem for iPhone and iPad". Under "Assets", click
     CarpeDiem.ipa to download it. The release notes say "build" and a
-    number: if it is 2026122710, it is this version. Go to step 16.
+    number: if it is 2026122810, it is this version. Go to step 16.
 15. Otherwise, have GitHub build it once (Part 3), then come back here.
 
 ONCE, ON THE WINDOWS LAPTOP

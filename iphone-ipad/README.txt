@@ -7,12 +7,17 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 2026122811 (2026122811), 2026-12-28. Carpe Diem build 1119, the full edition.
+Build 2026122910 (2026122910), 2026-12-29. Carpe Diem build 1120, the full edition.
 
 THIS PACKAGE IS FOR: iPhone and iPad (one app for both).
 
 
 NEW IN THIS BUILD
+  Carpe Diem's introduction door is refined. Its top bar now sits on the door's own frame line, clear of the greeting, with its own
+  Day and Night looks. The shapes of the day are cards of the app's light blue by Day and deep blue slate by Night. The books of
+  the shelf now lift whole and true: the light moves on a rising book, and the shelf beneath it shows as it then looks, with no gaps.
+
+EARLIER, IN CARPE DIEM 1119
   Carpe Diem's introduction door now wears the app's own colours, type and top bar, by Day and by Night. At its heart the centre
   of the logo stands in 3D: the fleur-de-lis as a shelf of gilt bronze and blue enamel (all gold by Night) holding the logo's five
   leather-bound books, with its gilt rays behind. Point at a book and it slides up from the shelf.
@@ -302,7 +307,7 @@ THE APP FILE, CarpeDiem.ipa
     and open the repository's "Releases" page, then the release
     "Carpe Diem for iPhone and iPad". Under "Assets", click
     CarpeDiem.ipa to download it. The release notes say "build" and a
-    number: if it is 2026122811, it is this version. Go to step 16.
+    number: if it is 2026122910, it is this version. Go to step 16.
 15. Otherwise, have GitHub build it once (Part 3), then come back here.
 
 ONCE, ON THE WINDOWS LAPTOP

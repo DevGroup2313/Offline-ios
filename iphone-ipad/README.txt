@@ -7,12 +7,18 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 2026122911 (2026122911), 2026-12-29. Carpe Diem build 1121, the full edition.
+Build 2026123010 (2026123010), 2026-12-30. Carpe Diem build 1122, the full edition.
 
 THIS PACKAGE IS FOR: iPhone and iPad (one app for both).
 
 
 NEW IN THIS BUILD
+  Tabula no longer flashes a pale band at the foot of the page while you type: the page and the grey around it now keep their
+  height from one key to the next. By Night, Tabula's status bar is dark, Imago's ribbon, tabs, boxes and dividers are dark with clear
+  lettering, and Abacus's formula examples and sheet tabs are easy to read. Every word in the five rooms now reads clearly by Day
+  and by Night, and a room opened in its own window keeps Night.
+
+EARLIER, IN CARPE DIEM 1121
   The Quiet Screen's sky is now a real photograph of fair-weather clouds, sharp and drifting slowly. By Night its clouds are lit
   by the moon, pass in front of it and hide the stars behind them. In the Quiet Screen's panel, under Sky, Day sky lets you choose
   Carpe Diem's own sky colours or the photograph's true colours.
@@ -312,7 +318,7 @@ THE APP FILE, CarpeDiem.ipa
     and open the repository's "Releases" page, then the release
     "Carpe Diem for iPhone and iPad". Under "Assets", click
     CarpeDiem.ipa to download it. The release notes say "build" and a
-    number: if it is 2026122911, it is this version. Go to step 16.
+    number: if it is 2026123010, it is this version. Go to step 16.
 15. Otherwise, have GitHub build it once (Part 3), then come back here.
 
 ONCE, ON THE WINDOWS LAPTOP

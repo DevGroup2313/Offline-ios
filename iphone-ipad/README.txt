@@ -7,12 +7,18 @@ See LICENCE.txt. Every distributed copy carries a build marker.
 CARPE DIEM FOR IPHONE AND IPAD
 ==============================
 
-Build 2026123010 (2026123010), 2026-12-30. Carpe Diem build 1122, the full edition.
+Build 2027010110 (2027010110), 2027-01-01. Carpe Diem build 1123, the full edition.
 
 THIS PACKAGE IS FOR: iPhone and iPad (one app for both).
 
 
 NEW IN THIS BUILD
+  On the Quiet Screen, the elven valley's middle waterfall slants again, as it was first made, in its own place, and now has its
+  pair beside it, slanting the same way: each pours from the cliff's own edge and widens as it falls, behind the bridge, which stays
+  steady; two more falls stand further along the cliffs. The valley's houses are quieter too: by Night moonlit stone, their windows
+  lit low and amber, as lamps and candles; by Day old ivory stone.
+
+EARLIER, IN CARPE DIEM 1122
   Tabula no longer flashes a pale band at the foot of the page while you type: the page and the grey around it now keep their
   height from one key to the next. By Night, Tabula's status bar is dark, Imago's ribbon, tabs, boxes and dividers are dark with clear
   lettering, and Abacus's formula examples and sheet tabs are easy to read. Every word in the five rooms now reads clearly by Day
@@ -318,7 +324,7 @@ THE APP FILE, CarpeDiem.ipa
     and open the repository's "Releases" page, then the release
     "Carpe Diem for iPhone and iPad". Under "Assets", click
     CarpeDiem.ipa to download it. The release notes say "build" and a
-    number: if it is 2026123010, it is this version. Go to step 16.
+    number: if it is 2027010110, it is this version. Go to step 16.
 15. Otherwise, have GitHub build it once (Part 3), then come back here.
 
 ONCE, ON THE WINDOWS LAPTOP
